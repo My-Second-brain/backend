@@ -1,7 +1,9 @@
+from pydantic import BaseModel
+
 class signUp(BaseModel):
     fullName: str
     email: str
-    hashed_password: str
+    password: str
 
 
 class logIn(BaseModel):
